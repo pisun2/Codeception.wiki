@@ -8,3 +8,15 @@
 
 - use npm:
 `sudo npm install -g phantomjs`
+
+- Start: `phantomjs --webdriver=4444`
+
+- Enable module:
+`modules:`<br/>
+   `      enabled: [Selenium2]`<br/>
+   `      config:`<br/>
+      `Selenium2:`<br/>
+         `url: 'http://localhost/'`<br/>
+         `browser: phantomjs`<br/>
+         `capabilities:`<br/>
+             `webStorageEnabled: true``<br/>
